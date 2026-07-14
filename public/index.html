@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!--
+  index.html
+  Drew Bryan
+  Anime Recommendation Project
+
+  This page allows the user to enter their name,
+  select an anime genre, and request a recommendation.
+-->
+
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Recomendation</title>
+    <link rel="stylesheet" href="style.css">
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="recommend.js"></script>
+</head>
+
+<body>
+    <!-- ---------- Page Layout Wrapper ---------- -->
+    <!-- Centers all content vertically and horizontally -->
+    <div class="info">
+
+        <!-- ---------- Main Card Container ---------- -->
+        <!-- Holds the title, form inputs, and button -->
+        <div class="info-container">
+
+            <!-- ---------- Page Title Section ---------- -->
+            <!-- Displays the heading at the top of the card -->
+            <div class="title-container">
+                <h1>Lets Recomend you an anime!</h1>
+            </div>
+
+            <!-- ---------- Recommendation Form Section ---------- -->
+            <!-- Contains name input and genre selection -->
+            <div class="rec-container">
+
+                <!-- User Name Input -->
+                <label for="name">Name:</label>
+                <input type="text" id="name">
+
+                <!-- ---------- Genre Selection Section ---------- -->
+                <div class="genre-list">
+
+                    <!-- Genre Dropdown Label -->
+                    <label for="genre">Genre:</label>
+
+                    <!-- Dropdown populated dynamically with genres -->
+                    <select id="genre-select"></select>
+
+                </div>
+            </div>
+
+            <!-- ---------- Recommend Button ---------- -->
+            <!-- Triggers the anime recommendation when clicked -->
+            <button type="button" id="recommend-btn">
+                Recommend
+            </button>
+
+        </div>
+    </div>
+</body>
+</html>

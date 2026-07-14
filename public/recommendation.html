@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime Recommendation</title>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="recommend.js" defer></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container">
+    <!-- Greeting -->
+    <h1 id="recommend-title">Here's animes for you</h1>
+    <p id="recommend-desc">Pick a genre and browse recommendations.</p>
+
+    <!-- Genre + changer -->
+    <div class="genre-row">
+      <h2 id="genre-display">Genre: <span id="genre-name"></span></h2>
+
+      <label for="genre-select" class="sr-only">Change Genre</label>
+      <select id="genre-select"></select>
+    </div>
+
+<!-- Anime Card -->
+<section class="anime-card">
+  <!-- LEFT: Image -->
+  <div class="anime-image-wrap">
+    <img id="anime-img" src="" alt="Anime cover" />
+  </div>
+
+  <!-- RIGHT: Content -->
+  <div class="anime-right">
+    <!-- TOP: Info -->
+    <div class="anime-info">
+      <h2 id="anime-title">Anime Title</h2>
+
+      <p class="meta">
+        <strong>Author:</strong> <span id="anime-author"></span>
+      </p>
+
+      <p class="meta">
+        <strong>Release Date:</strong> <span id="anime-release"></span>
+      </p>
+    </div>
+
+    <!-- BOTTOM: Description -->
+    <div class="anime-about">
+      <h3>About</h3>
+      <p id="anime-description">
+        Description goes here...
+      </p>
+    </div>
+  </div>
+</section>
+
+    <!-- Arrows / Navigation -->
+    <div class="nav-row">
+      <button id="prev-anime" type="button" aria-label="Previous anime">←</button>
+      <p id="anime-counter">1 / 1</p>
+      <button id="next-anime" type="button" aria-label="Next anime">→</button>
+    </div>
+
+  </main>
+</body>
+</html>

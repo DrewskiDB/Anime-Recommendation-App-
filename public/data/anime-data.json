@@ -1,0 +1,236 @@
+{
+  "genres": [
+    { "genre_id": 1, "genre_name": "Shonen" },
+    { "genre_id": 2, "genre_name": "Isekai" },
+    { "genre_id": 3, "genre_name": "Sci-Fi" },
+    { "genre_id": 4, "genre_name": "Fantasy" },
+    { "genre_id": 5, "genre_name": "Sports" }
+  ],
+  "anime": [
+    {
+      "anime_id": 1,
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "release_year": 2009,
+      "author": "Hiromu Arakawa",
+      "about": "Brothers Edward and Alphonse Elric search for the Philosopher's Stone, hoping to restore their bodies, which were lost when they attempted to use their alchemy skills to resurrect their deceased mother.",
+      "image_url": "images/fmab.jpg",
+      "genre_id": 1
+    },
+    {
+      "anime_id": 2,
+      "title": "Attack on Titan",
+      "release_year": 2013,
+      "author": "Hajime Isayama",
+      "about": "Humanity survives behind massive walls against man-eating Titans. After a Colossal Titan destroys his home and kills his mother, Eren Jaeger joins the Scout Regiment.",
+      "image_url": "images/aot.jpg",
+      "genre_id": 1
+    },
+    {
+      "anime_id": 3,
+      "title": "Jojo's Bizarre Adventure",
+      "release_year": 2012,
+      "author": "Hirohiko Araki",
+      "about": "The Joestar family battles supernatural evil across generations with evolving powers and strange adventures.",
+      "image_url": "images/jojo.jpg",
+      "genre_id": 1
+    },
+    {
+      "anime_id": 4,
+      "title": "Demon Slayer",
+      "release_year": 2019,
+      "author": "Koyoharu Gotouge",
+      "about": "Tanjiro Kamado joins the Demon Slayer Corps to avenge his family and cure his demonized sister.",
+      "image_url": "images/demonslayer.jpg",
+      "genre_id": 1
+    },
+    {
+      "anime_id": 5,
+      "title": "My Hero Academia",
+      "release_year": 2016,
+      "author": "Kohei Horikoshi",
+      "about": "Izuku Midoriya inherits One For All and trains at U.A. High School to become a hero.",
+      "image_url": "images/mha.jpg",
+      "genre_id": 1
+    },
+    {
+      "anime_id": 6,
+      "title": "Sword Art Online",
+      "release_year": 2012,
+      "author": "Reki Kawahara",
+      "about": "Players are trapped in a life-or-death virtual game and must clear all 100 floors to escape.",
+      "image_url": "images/sao.jpg",
+      "genre_id": 2
+    },
+    {
+      "anime_id": 7,
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "release_year": 2022,
+      "author": "Rifujin na Magonote",
+      "about": "A man reincarnates into a fantasy world and tries to live without regrets.",
+      "image_url": "images/jobless.jpg",
+      "genre_id": 2
+    },
+    {
+      "anime_id": 8,
+      "title": "KonoSuba",
+      "release_year": 2016,
+      "author": "Natsume Akatsuki",
+      "about": "A shut-in is reincarnated into a fantasy world with a useless goddess and a chaotic party.",
+      "image_url": "images/konosuba.jpg",
+      "genre_id": 2
+    },
+    {
+      "anime_id": 9,
+      "title": "No Game No Life",
+      "release_year": 2014,
+      "author": "Yuu Kamiya",
+      "about": "Siblings Sora and Shiro are transported to a world where conflicts are settled through games.",
+      "image_url": "images/nogamenolife.jpg",
+      "genre_id": 2
+    },
+    {
+      "anime_id": 10,
+      "title": "That Time I Got Reincarnated as a Slime",
+      "release_year": 2018,
+      "author": "Fuse",
+      "about": "A salaryman dies and is reborn as a slime with extraordinary powers in a fantasy world.",
+      "image_url": "images/slime.jpg",
+      "genre_id": 2
+    },
+    {
+      "anime_id": 11,
+      "title": "Steins;Gate",
+      "release_year": 2011,
+      "author": "Chiyomaru Shikura",
+      "about": "A lab experiment sends text messages to the past and changes the course of history.",
+      "image_url": "images/steinsgate.jpg",
+      "genre_id": 3
+    },
+    {
+      "anime_id": 12,
+      "title": "Cowboy Bebop",
+      "release_year": 1998,
+      "author": "Shinichiro Watanabe",
+      "about": "A crew of bounty hunters drifts across the solar system while chasing criminals and confronting their pasts.",
+      "image_url": "images/bebop.jpg",
+      "genre_id": 3
+    },
+    {
+      "anime_id": 13,
+      "title": "DanDaDan",
+      "release_year": 2024,
+      "author": "Yukinobu Tatsu",
+      "about": "A supernatural comedy where ghosts, aliens, and romance collide in a chaotic adventure.",
+      "image_url": "images/dandadan.jpg",
+      "genre_id": 3
+    },
+    {
+      "anime_id": 14,
+      "title": "Kaiju No. 8",
+      "release_year": 2024,
+      "author": "Naoya Matsumoto",
+      "about": "Kafka Hibino becomes a kaiju-fighting hero after a strange transformation.",
+      "image_url": "images/kaiju.jpg",
+      "genre_id": 3
+    },
+    {
+      "anime_id": 15,
+      "title": "Dr. Stone",
+      "release_year": 2019,
+      "author": "Boichi and Riichiro Inagaki",
+      "about": "A science-driven teen awakens in a world turned to stone and rebuilds civilization from scratch.",
+      "image_url": "images/stone.jpg",
+      "genre_id": 3
+    },
+    {
+      "anime_id": 16,
+      "title": "Fairy Tail",
+      "release_year": 2009,
+      "author": "Hiro Mashima",
+      "about": "Lucy joins the Fairy Tail guild and embarks on action-packed magical adventures.",
+      "image_url": "images/fairytail.jpg",
+      "genre_id": 4
+    },
+    {
+      "anime_id": 17,
+      "title": "Tsukimichi: Moonlit Fantasy",
+      "release_year": 2021,
+      "author": "Kei Azumi",
+      "about": "A hero is rejected by the goddess and forced to survive in a dangerous fantasy world.",
+      "image_url": "images/moonlight.jpg",
+      "genre_id": 4
+    },
+    {
+      "anime_id": 18,
+      "title": "Made in Abyss",
+      "release_year": 2017,
+      "author": "Akihito Tsukushi",
+      "about": "Riko and Reg descend into the Abyss in search of answers and adventure.",
+      "image_url": "images/abyss.jpg",
+      "genre_id": 4
+    },
+    {
+      "anime_id": 19,
+      "title": "Hell's Paradise",
+      "release_year": 2022,
+      "author": "Yuji Kaku",
+      "about": "An assassin accepts a deadly mission on a mysterious island to earn his freedom.",
+      "image_url": "images/paradise.jpg",
+      "genre_id": 4
+    },
+    {
+      "anime_id": 20,
+      "title": "Frieren: Beyond Journey's End",
+      "release_year": 2023,
+      "author": "Kanehito Yamada",
+      "about": "An elf mage reflects on past adventures while traveling through a world shaped by memory and time.",
+      "image_url": "images/frieren.jpg",
+      "genre_id": 4
+    },
+    {
+      "anime_id": 21,
+      "title": "Haikyuu!!",
+      "release_year": 2014,
+      "author": "Haruichi Furudate",
+      "about": "Shoyo Hinata dreams of becoming a great volleyball player and overcoming his rivals.",
+      "image_url": "images/haikyuu.jpg",
+      "genre_id": 5
+    },
+    {
+      "anime_id": 22,
+      "title": "Kuroko's Basketball",
+      "release_year": 2012,
+      "author": "Tadatoshi Fujimaki",
+      "about": "A phantom player joins Seirin High and helps build a championship team.",
+      "image_url": "images/kuroko.jpg",
+      "genre_id": 5
+    },
+    {
+      "anime_id": 23,
+      "title": "Blue Lock",
+      "release_year": 2022,
+      "author": "Muneyuki Kaneshiro",
+      "about": "A ruthless striker-training program pushes young players to become the best in the world.",
+      "image_url": "images/bluelock.jpg",
+      "genre_id": 5
+    },
+    {
+      "anime_id": 24,
+      "title": "Hajime no Ippo",
+      "release_year": 2000,
+      "author": "George Morikawa",
+      "about": "Ippo Makunouchi grows from a bullied teen into a dedicated boxer.",
+      "image_url": "images/ippo.jpg",
+      "genre_id": 5
+    },
+    {
+      "anime_id": 25,
+      "title": "Yuri on Ice",
+      "release_year": 2016,
+      "author": "Mitsurou Kubo",
+      "about": "A figure skater's life changes when his idol becomes his coach.",
+      "image_url": "images/yurionice.jpg",
+      "genre_id": 5
+    }
+  ]
+}

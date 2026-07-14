@@ -1,0 +1,358 @@
+/**
+ * style.css
+ * Drew Bryan
+ * Anime Recommendation Project
+ *
+ * Styles the index form page + the recommendation display page.
+ * Uses flexbox for layout, bordered “card” sections, and simple hover effects.
+ */
+
+
+/*  
+  - Centers the form card in the middle of the screen
+  - Sets a light background behind the card
+*/
+.info {
+  min-height: 100vh;            /* Make this section at least the full height of the screen */
+  display: flex;                /* Use flexbox so we can easily center the content */
+  justify-content: center;      /* Center the card horizontally */
+  align-items: center;          /* Center the card vertically */
+  background-color: #f4f4f4;    /* Light gray background behind the white card */
+}
+
+/*  
+  - Controls the size and “card” look of the form box
+*/
+.info-container {
+  width: 420px;                 /* Set a fixed card width */
+  padding: 24px;                /* Add space inside the card */
+  background-color: white;      /* White card background */
+  border: 2px solid #111;       /* Dark border outline */
+  border-radius: 10px;          /* Round the card corners */
+}
+
+
+/*  
+  - Styles the main title on the index page
+*/
+.title-container h1 {
+  margin: 0 0 20px 0;           /* Remove top margin, add space below the title */
+  font-size: 26px;              /* Set title text size */
+  text-align: center;           /* Center the title text */
+  text-transform: capitalize;   /* Capitalize the first letter of each word */
+}
+
+
+/*  
+  - Stacks labels + inputs in a clean vertical layout
+*/
+.rec-container {
+  display: flex;                /* Use flexbox for stacking */
+  flex-direction: column;       /* Stack children vertically */
+  gap: 14px;                    /* Add consistent spacing between form groups */
+}
+
+/*  
+  Form Labels
+  - Makes labels readable and aligned
+*/
+.rec-container label {
+  font-weight: bold;            /* Make label text bold */
+  margin-bottom: 4px;           /* Add a little space under the label */
+  display: block;               /* Make label take a full line */
+  text-align: left;             /* Keep label text aligned to the left */
+}
+
+/*  
+  Form Inputs + Selects
+  - Gives inputs consistent sizing and borders
+*/
+.rec-container input,
+.rec-container select {
+  width: 100%;                  /* Make fields stretch across the container */
+  padding: 10px;                /* Add space inside the field */
+  font-size: 16px;              /* Set readable text size */
+  border: 2px solid #111;       /* Dark border around the field */
+  border-radius: 6px;           /* Slightly rounded corners */
+}
+
+
+/*  
+  - Stacks genre options vertically (checkboxes or selects)
+*/
+.genre-list {
+  display: flex;                /* Use flexbox layout */
+  flex-direction: column;       /* Stack genre options top-to-bottom */
+}
+
+
+/*  
+
+  - Centered button with border and hover feedback
+*/
+#recommend-btn {
+  display: block;               /* Allow margin auto centering */
+  margin: 20px auto 0 auto;     /* Add space above and center the button */
+  padding: 12px 24px;           /* Make the button bigger (height/width feel) */
+  font-size: 16px;              /* Button text size */
+  border: 2px solid #111;       /* Dark border around the button */
+  border-radius: 8px;           /* Rounded corners */
+  background-color: white;      /* Default white background */
+  cursor: pointer;              /* Show pointer cursor to indicate it’s clickable */
+}
+
+/*  
+  Recommend Button Hover
+  - Gives the user feedback when hovering
+*/
+#recommend-btn:hover {
+  background-color: #eaeaea;    /* Slight gray background on hover */
+}
+
+
+/*  
+  - Global sizing rule + general page styling
+*/
+* {
+  box-sizing: border-box;       /* Include padding/borders in width/height calculations */
+}
+
+/*  
+  Global Body Styling
+  - Sets page font and default colors
+*/
+body {
+  margin: 0;                    /* Remove default browser margin */
+  font-family: Arial, Helvetica, sans-serif; /* Set a clean readable font */
+  background: #f4f4f4;          /* Light gray page background */
+  color: #111;                  /* Dark text color for readability */
+}
+
+/*  
+  Main Content Container
+  - Centers the recommendation content and limits width
+*/
+.container {
+  width: min(1000px, 92%);      /* Use up to 1000px, but shrink on smaller screens */
+  margin: 40px auto;            /* Add vertical spacing and center horizontally */
+  background: white;            /* White background for the content card */
+  padding: 24px;                /* Space inside the container */
+  border: 2px solid #111;       /* Dark border outline */
+  border-radius: 10px;          /* Rounded corners */
+}
+
+
+/*  
+  ---------- Top Headings ----------
+  - Title + description on the recommendation page
+*/
+#recommend-title {
+  margin: 0 0 6px 0;            /* No top margin, small spacing below */
+  font-size: 32px;              /* Large headline size */
+}
+
+/*  
+  Recommendation Description Text
+*/
+#recommend-desc {
+  margin: 0 0 18px 0;           /* Add space under the description */
+  font-size: 16px;              /* Normal paragraph size */
+  opacity: 0.9;                 /* Slightly faded text to look like a subtitle */
+}
+
+
+/*  
+  ---------- Genre Row (title left, dropdown right) ----------
+  - Holds current genre text and the dropdown selector
+*/
+.genre-row {
+  display: flex;                /* Put the title and dropdown on one row */
+  align-items: center;          /* Vertically align items in the row */
+  justify-content: space-between; /* Push title left and dropdown right */
+  gap: 12px;                    /* Add spacing between the two items */
+  margin: 10px 0 18px 0;        /* Space above and below the row */
+  padding: 12px;                /* Space inside the row box */
+  border: 2px solid #111;       /* Dark border outline */
+  border-radius: 10px;          /* Rounded corners */
+  background: #fff;             /* White background */
+}
+
+/*  
+  Current Genre Text
+*/
+#genre-display {
+  margin: 0;                    /* Remove default paragraph margin */
+  font-size: 20px;              /* Make the genre label bigger */
+}
+
+/*  
+  Genre Dropdown Selector
+*/
+#genre-select {
+  width: 240px;                 /* Default dropdown width */
+  max-width: 45%;               /* Prevent dropdown from taking over on smaller screens */
+  padding: 10px 12px;           /* Add internal spacing */
+  border: 2px solid #111;       /* Dark border */
+  border-radius: 8px;           /* Rounded corners */
+  background: #fff;             /* White background */
+  font-size: 16px;              /* Readable option text size */
+}
+
+
+/*  
+  ---------- Anime Card Layout ----------
+  - Big two-column card: image left, details right
+*/
+.anime-card {
+  display: flex;                /* Create a side-by-side layout */
+  gap: 18px;                    /* Space between left and right columns */
+  padding: 18px;                /* Space inside the card */
+  border: 2px solid #111;       /* Dark card border */
+  border-radius: 12px;          /* Rounded corners */
+  background: #fff;             /* White card background */
+  align-items: stretch;         /* Make both columns stretch to the same height */
+}
+
+
+/*  
+  Left Image Box
+  - Displays the anime poster image area
+*/
+.anime-image-wrap {
+  flex: 0 0 320px;              /* Fixed-width left column (no grow/shrink) */
+  border: 2px solid #111;       /* Border around the image area */
+  border-radius: 10px;          /* Rounded corners */
+  overflow: hidden;             /* Hide image overflow so corners stay rounded */
+  background: #eaeaea;          /* Gray placeholder background */
+  display: flex;                /* Flexbox used to center image if needed */
+  align-items: center;          /* Vertical center */
+  justify-content: center;      /* Horizontal center */
+  min-height: 360px;            /* Give a tall panel even if image is missing */
+}
+
+/*  
+  Anime Image Itself
+  - Makes image fill the left panel nicely
+*/
+#anime-img {
+  width: 100%;                  /* Fill the width of the wrapper */
+  height: 100%;                 /* Fill the height of the wrapper */
+  object-fit: cover;            /* Crop image to fill without stretching */
+  display: block;               /* Remove inline image spacing/gaps */
+}
+
+
+/*  
+  Right Side Stack
+  - Holds the info box and the description box
+*/
+.anime-right {
+  flex: 1;                      /* Take remaining space to the right of the image */
+  display: flex;                /* Use flexbox stacking */
+  flex-direction: column;       /* Stack blocks top-to-bottom */
+  gap: 14px;                    /* Space between info and description */
+}
+
+
+/*  
+  Top-Right Info Block
+  - Contains title + meta (episodes, rating, etc.)
+*/
+.anime-info {
+  border: 2px solid #111;       /* Border around the info box */
+  border-radius: 10px;          /* Rounded corners */
+  padding: 14px;                /* Space inside the info box */
+  background: #fff;             /* White background */
+}
+
+/*  
+  Anime Title Text
+*/
+#anime-title {
+  margin: 0 0 10px 0;           /* Remove top margin and add space under title */
+  font-size: 26px;              /* Larger heading size */
+}
+
+/*  
+  Meta Lines 
+*/
+.meta {
+  margin: 6px 0;                /* Add spacing above and below meta lines */
+  font-size: 16px;              /* Normal readable size */
+}
+
+
+/*  
+  Bottom-Right Description Block
+  - Contains synopsis/about text
+*/
+.anime-about {
+  border: 2px solid #111;       /* Border around the description box */
+  border-radius: 10px;          /* Rounded corners */
+  padding: 14px;                /* Space inside the description box */
+  background: #fff;             /* White background */
+  flex: 1;                      /* Expand to fill leftover height under the info box */
+}
+
+/*  
+  Description Header ("About", etc.)
+*/
+.anime-about h3 {
+  margin: 0 0 8px 0;            /* Remove top margin and add space below */
+  font-size: 18px;              /* Slightly bigger than normal text */
+}
+
+/*  
+  Description Paragraph Text
+*/
+#anime-description {
+  margin: 0;                    /* Remove default paragraph margin */
+  line-height: 1.4;             /* Increase line spacing for readability */
+  font-size: 16px;              /* Normal paragraph text size */
+}
+
+
+/*  
+  - Navigation buttons + counter centered under the anime card
+*/
+.nav-row {
+  display: flex;                /* Put buttons and counter on one row */
+  align-items: center;          /* Vertically align them */
+  justify-content: center;      /* Center the whole row */
+  gap: 14px;                    /* Space between buttons and counter */
+  margin-top: 16px;             /* Space above the navigation row */
+}
+
+/*  
+  Previous / Next Buttons
+  - Styles both arrow buttons the same
+*/
+#prev-anime,
+#next-anime {
+  width: 52px;                  /* Button width */
+  height: 44px;                 /* Button height */
+  border: 2px solid #111;       /* Dark border */
+  border-radius: 10px;          /* Rounded corners */
+  background: #fff;             /* White background */
+  font-size: 22px;              /* Big arrow size */
+  cursor: pointer;              /* Pointer cursor on hover */
+}
+
+/*  
+  Hover Effect for Arrow Buttons
+  - Tiny lift effect for feedback
+*/
+#prev-anime:hover,
+#next-anime:hover {
+  transform: translateY(-1px);  /* Move button up slightly on hover */
+}
+
+/*  
+  Anime Counter Text 
+*/
+#anime-counter {
+  margin: 0;                    /* Remove default paragraph margin */
+  min-width: 80px;              /* Keep space so layout doesn’t jump when numbers change */
+  text-align: center;           /* Center the counter text */
+  font-weight: 600;             /* Slightly bold to stand out */
+}

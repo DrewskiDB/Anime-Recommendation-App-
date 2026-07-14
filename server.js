@@ -18,7 +18,8 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Serve all static files from the "public" folder
-app.use(express.static("public"));
+// Serve static files from the project root so assets work after moving
+app.use(express.static("."));
 
 
 var mysql = require("mysql2");
